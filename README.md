@@ -2,6 +2,12 @@
 
 ## Author: Jack Beneigh
 
+
+## Link to Video
+
+Link: https://drive.google.com/file/d/17kqf88i7jfVq3oW1osr1SpiEZNpfCKD5/view?usp=drive_link
+
+
 ## Packages and Data Link
 
 Keras, Pandas, Numpy, Seaborn, matplotlib, Tensorflow, Tranformers, Torch, AST
